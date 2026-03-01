@@ -1,0 +1,16 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Git specific
+.git/

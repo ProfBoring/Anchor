@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Anchor",
+  "version": "1.0",
+  "description": "Know what you actually know. A Socratic tutor for the web.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab",
+    "scripting",
+    "sidePanel"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "readability.js",
+        "content.js"
+      ]
+    }
+  ],
+  "side_panel": {
+    "default_path": "sidebar/sidebar.html"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}

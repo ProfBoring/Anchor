@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Anchor Question</title>
+    <link rel="stylesheet" href="question.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Anchor</h1>
+            <span id="topic-badge" class="badge">General Knowledge</span>
+        </header>
+
+        <main>
+            <div class="article-info">
+                <p id="article-title" class="title-text">Loading article...</p>
+            </div>
+
+            <div id="question-container" class="card">
+                <p id="question-text" class="question">Generating your question...</p>
+                <div id="mcq-options" class="options-grid" style="display: none;">
+                    <!-- MCQ buttons will be injected here -->
+                </div>
+            </div>
+
+            <div class="answer-section">
+                <div id="long-answer-section">
+                    <textarea id="student-answer" placeholder="Type your answer here..."></textarea>
+                </div>
+
+                <div class="confidence-selector">
+                    <p>How sure are you?</p>
+                    <div class="buttons">
+                        <button class="conf-btn" data-conf="know_it">Know it</button>
+                        <button class="conf-btn" data-conf="unsure">Unsure</button>
+                        <button class="conf-btn" data-conf="guessing">Guessing</button>
+                    </div>
+                </div>
+
+                <button id="submit-answer" class="primary-btn" disabled>Check Answer</button>
+
+                <div id="feedback-section" class="feedback-card" style="display: none;">
+                    <h3 id="feedback-score"></h3>
+                    <p id="feedback-text"></p>
+                    <button id="close-panel" class="secondary-btn">Got it</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="question.js"></script>
+</body>
+
+</html>

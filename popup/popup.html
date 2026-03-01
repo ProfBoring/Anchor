@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Anchor Popup</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Anchor</h1>
+
+      <!-- AI Setup (Gemini Recommended) -->
+      <div id="api-setup" class="section hidden">
+        <p class="subtitle">Recommended: Enter Gemini API Key</p>
+        <div class="input-row">
+          <input
+            type="password"
+            id="geminiKey"
+            placeholder="Enter Gemini Key"
+          />
+          <button id="saveGeminiButton">Save</button>
+        </div>
+        <p class="info" style="border: none; margin: 0; padding: 0">
+          Get it at
+          <a href="https://aistudio.google.com/" target="_blank"
+            >Google AI Studio</a
+          >
+        </p>
+
+        <div class="divider"><span>OR</span></div>
+
+        <p class="subtitle">Enter Groq API Key</p>
+        <div class="input-row">
+          <input type="password" id="groqKey" placeholder="gsk_..." />
+          <button id="saveGroqButton">Save</button>
+        </div>
+        <p class="info" style="border: none; margin: 0; padding: 0">
+          Get it at
+          <a href="https://console.groq.com/keys" target="_blank"
+            >Groq Console</a
+          >
+        </p>
+      </div>
+
+      <!-- Session Start -->
+      <div id="session-start" class="section hidden">
+        <p class="subtitle">What are you studying today?</p>
+        <div class="input-stack">
+          <input
+            type="text"
+            id="sessionTopic"
+            placeholder="e.g. French Revolution"
+          />
+          <div class="input-row">
+            <button id="startSessionButton" style="flex: 2">Let's Go!</button>
+            <button id="viewHistoryButton" class="secondary" style="flex: 1">
+              History
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Session -->
+      <div id="session-active" class="section hidden">
+        <p class="subtitle">Session Active</p>
+        <h2 id="active-topic-name">...</h2>
+        <p class="info">
+          Anchor is tracking your research. Read and scroll to generate
+          questions!
+        </p>
+        <div class="button-group">
+          <button id="viewHomeButton" class="secondary">View Homepage</button>
+          <button id="endSessionButton" class="danger">End Session</button>
+        </div>
+      </div>
+
+      <p id="status" class="status"></p>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
