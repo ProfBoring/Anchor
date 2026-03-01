@@ -1,18 +1,15 @@
 # Anchor
 
-Know what you actually know. A Socratic tutor for the web.
+Know what you actually know.
 
 ## Overview
 
-Anchor is a Chrome extension designed to transform passive reading into active learning. By monitoring your reading progress and asking deep, Socratic questions when you finish an article or switch tabs, it helps you verify your understanding and identifies knowledge gaps.
+Anchor is a Chrome extension designed to transform passive reading into active learning. By monitoring your reading progress and asking questions when you finish an article.
 
 ## Features
 
 - Article Scraping: Automatically extracts clean article text using Readability.js.
 - Socratic Questioning: Generates thought-provoking MCQs and open-ended questions using Gemini Flash.
-- Knowledge Tracking: Persists your learning progress and provides session summaries.
-- Focus Intervention: Intervenes when you switch tabs without finishing an article to keep you focused.
-- Knowledge Graph: Visualizes your study sessions as a mindmap.
 
 ## Tech Stack
 
